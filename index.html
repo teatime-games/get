@@ -11,13 +11,13 @@ p{color:#B0A090}
 <h1>TeaTime</h1>
 <p>Ad-free puzzles and board games. No tracking.</p>
 <p id="msg">Choose your store:</p>
-<a class="b" id="ios" href="https://apps.apple.com/app/teatime/idREPLACE_ME">App Store (iPhone / iPad)</a>
-<a class="b" id="android" href="https://play.google.com/store/apps/details?id=REPLACE_ME">Google Play (Android)</a>
+<a class="b" id="ios" href="https://apps.apple.com/app/idREPLACE_WITH_NUMERIC_APPLE_ID">App Store (iPhone / iPad)</a>
+<a class="b" id="android" href="https://play.google.com/store/apps/details?id=com.teatime.teatime">Google Play (Android)</a>
 <script>
 var ua=navigator.userAgent||"";
 var isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 var isAndroid=/Android/.test(ua);
 var target=isIOS?document.getElementById("ios"):isAndroid?document.getElementById("android"):null;
-if(target){document.getElementById("msg").textContent="Taking you to the store\u2026";
+if(target&&target.href.indexOf("REPLACE_")<0){document.getElementById("msg").textContent="Taking you to the store\u2026";
 setTimeout(function(){location.replace(target.href)},300);}
 </script></main></body></html>
