@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get TeaTime</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1A1208;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:24px}
+a.b{display:block;margin:12px auto;max-width:320px;padding:16px;border-radius:14px;background:#5B8FA8;color:#fff;text-decoration:none;font-size:18px}
+p{color:#B0A090}
+</style></head><body><main>
+<div style="font-size:56px">&#129754;</div>
+<h1>TeaTime</h1>
+<p>Ad-free puzzles and board games. No tracking.</p>
+<p id="msg">Choose your store:</p>
+<a class="b" id="ios" href="https://apps.apple.com/app/teatime/idREPLACE_ME">App Store (iPhone / iPad)</a>
+<a class="b" id="android" href="https://play.google.com/store/apps/details?id=REPLACE_ME">Google Play (Android)</a>
+<script>
+var ua=navigator.userAgent||"";
+var isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+var isAndroid=/Android/.test(ua);
+var target=isIOS?document.getElementById("ios"):isAndroid?document.getElementById("android"):null;
+if(target){document.getElementById("msg").textContent="Taking you to the store\u2026";
+setTimeout(function(){location.replace(target.href)},300);}
+</script></main></body></html>
